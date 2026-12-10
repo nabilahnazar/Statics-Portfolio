@@ -18,3 +18,14 @@ permalink: /projects/bridge-design/
 - [Deflection Analysis](/Statics-Portfolio/bridge/deflection/)
 - [Weight Optimization](/Statics-Portfolio/bridge/optimization/)
 - [Final CAD Design](/Statics-Portfolio/bridge/final-design/)
+
+- Design Iterations: Initial sketches and proposed truss geometry
+- Dimensioned engineering drawing
+- Free-body diagrams
+- Complete member-force analysis
+- Material and cross-section selection justification with stress analysis
+- Vertical deflection calculation
+- Total structural mass calculation
+- Comparison of design iterations
+- Final Design Drawing & CAD and engineering recommendations
+
