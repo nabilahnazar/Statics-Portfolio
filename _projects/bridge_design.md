@@ -8,13 +8,14 @@ permalink: /projects/bridge-design/
 
 ## Project Overview
 
+
 ## Project Documentation
 
-- [Design Objectives and Requirements](/Statics-Portfolio/bridge/design-requirements/)
-- [Design Iterations and Truss Selection](/Statics-Portfolio/bridge/design-iterations/)
-- [Structural Analysis](/Statics-Portfolio/bridge/structural-analysis/)
-- [Material Selection and Stress Analysis](/Statics-Portfolio/bridge/stress-analysis/)
-- [Buckling Analysis](/Statics-Portfolio/bridge/buckling/)
-- [Deflection Analysis](/Statics-Portfolio/bridge/deflection/)
-- [Weight Optimization](/Statics-Portfolio/bridge/optimization/)
-- [Final Design and Recommendation](/Statics-Portfolio/bridge/final-design/)
+- [Design Objectives and Requirements](https://nabilahnazar.github.io/Statics-Portfolio/bridge/design-requirements/)
+- [Design Iterations and Truss Selection](https://nabilahnazar.github.io/Statics-Portfolio/bridge/design-iterations/)
+- [Structural Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/structural-analysis/)
+- [Material Selection and Stress Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/stress-analysis/)
+- [Buckling Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/buckling/)
+- [Deflection Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/deflection/)
+- [Weight Optimization](https://nabilahnazar.github.io/Statics-Portfolio/bridge/optimization/)
+- [Final CAD Design and Engineering Recommendations](https://nabilahnazar.github.io/Statics-Portfolio/bridge/final-design/)
