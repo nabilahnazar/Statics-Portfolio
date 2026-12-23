@@ -18,4 +18,4 @@ permalink: /projects/bridge-design/
 - [Buckling Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/buckling/)
 - [Deflection Analysis](https://nabilahnazar.github.io/Statics-Portfolio/bridge/deflection/)
 - [Weight Optimization](https://nabilahnazar.github.io/Statics-Portfolio/bridge/optimization/)
-- [Final CAD Design and Engineering Recommendations](https://nabilahnazar.github.io/Statics-Portfolio/bridge/final-design/)
+- [Final Design and Engineering Recommendations](https://nabilahnazar.github.io/Statics-Portfolio/bridge/final-design/)
